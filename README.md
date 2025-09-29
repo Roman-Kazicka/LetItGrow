@@ -1,2 +1,2 @@
 # LetItGrow
-Place for supportin innovations, new ideas, startups not only in IT Domain
+Place for supporting innovations, new ideas, startups not only in IT Domain
